@@ -1,0 +1,918 @@
+
+
+
+* {
+    box-sizing: border-box;
+  }
+  
+  html, body {
+    margin: 0;
+    background: white;
+  }
+  
+  html {
+    scrollbar-width: none;
+  }
+  
+  html::-webkit-scrollbar {
+    display: none;
+  }
+  
+  
+ 
+  
+  .animated {
+    display: none;
+  }
+  
+  .layer {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    display: grid;
+    place-items: center;
+  }
+  
+  .layer .page-image {
+    display: block;
+    width: min(100vw, 177.77778vh);
+    aspect-ratio: 16 / 9;
+    clip-path: inset(0 var(--right, 0%) 0 var(--left, 0%));
+  }
+  
+  
+
+  @supports (animation-timeline: scroll(root block)) {
+  
+    .fallback {
+      display: none;
+    }
+  
+    .animated {
+      display: block;
+      height: 1000vh;
+    }
+  
+    .stage {
+      position: sticky;
+      top: 0;
+      height: 100vh;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+    }
+  
+    .frame {
+      position: relative;
+      width: min(100vw, 177.77778vh);
+      aspect-ratio: 16 / 9;
+      overflow: hidden;
+    }
+  
+    .photo {
+      position: absolute;
+      background-repeat: no-repeat;
+      animation-duration: 1s;
+      animation-timing-function: linear;
+      animation-fill-mode: both;
+      animation-timeline: scroll(root block);
+    }
+  
+  
+   
+  
+    .photo01 {
+      background-image: url("images/photo01.jpg");
+      animation-name: photo01-move;
+      z-index: 1;
+    }
+  
+    @keyframes photo01-move {
+  
+      0%, 73% {
+        left: 0%;
+        top: 102%;
+        width: 8.64583%;
+        height: 20.46296%;
+        background-size: 100% 100.15082%;
+        background-position: 0% 50.00465%;
+        opacity: 1;
+      }
+  
+      81.666667%, 83.333333%, 84.666667% {
+        left: 0%;
+        top: 43.51852%;
+        width: 8.64583%;
+        height: 20.46296%;
+        background-size: 100% 100.15082%;
+        background-position: 0% 50.00465%;
+        opacity: 1;
+      }
+  
+      89.166667%, 100% {
+        left: 0%;
+        top: 36.85185%;
+        width: 7.91667%;
+        height: 18.7963%;
+        background-size: 100.16446% 100%;
+        background-position: 50.0014% 0%;
+        opacity: 1;
+      }
+    }
+  
+  
+    
+  
+    .photo02 {
+      background-image: url("images/photo02.jpg");
+      animation-name: photo02-move;
+      z-index: 2;
+    }
+  
+    @keyframes photo02-move {
+  
+      0%, 55.666667% {
+        left: 0%;
+        top: 102%;
+        width: 12.60417%;
+        height: 16.66667%;
+        background-size: 100% 100.83333%;
+        background-position: 0% 50%;
+        opacity: 1;
+      }
+  
+      60.333333%, 66.666667%, 68% {
+        left: 0%;
+        top: 45.92593%;
+        width: 12.60417%;
+        height: 16.66667%;
+        background-size: 100% 100.83333%;
+        background-position: 0% 50%;
+        opacity: 1;
+      }
+  
+      72.5%, 83.333333%, 84.666667% {
+        left: 8.64583%;
+        top: 46.01852%;
+        width: 11.45833%;
+        height: 15.37037%;
+        background-size: 100.60607% 100%;
+        background-position: 49.99933% 0%;
+        opacity: 1;
+      }
+  
+      89.166667%, 100% {
+        left: 7.91667%;
+        top: 39.16667%;
+        width: 10.57292%;
+        height: 14.07407%;
+        background-size: 100% 100.16446%;
+        background-position: 0% 50.003%;
+        opacity: 1;
+      }
+    }
+  
+  
+   
+  
+    .photo03 {
+      background-image: url("images/photo03.jpg");
+      animation-name: photo03-move;
+      z-index: 3;
+    }
+  
+    @keyframes photo03-move {
+  
+      0%, 39% {
+        left: 0%;
+        top: 102%;
+        width: 16.14583%;
+        height: 21.48148%;
+        background-size: 100% 100.21552%;
+        background-position: 0% 50%;
+        opacity: 1;
+      }
+  
+      43.666667%, 50%, 51.333333% {
+        left: 0%;
+        top: 42.12963%;
+        width: 16.14583%;
+        height: 21.48148%;
+        background-size: 100% 100.21552%;
+        background-position: 0% 50%;
+        opacity: 1;
+      }
+  
+      55.833333%, 66.666667%, 68% {
+        left: 12.60417%;
+        top: 45.92593%;
+        width: 12.60417%;
+        height: 16.66667%;
+        background-size: 100% 100.83333%;
+        background-position: 0% 50%;
+        opacity: 1;
+      }
+  
+      72.5%, 83.333333%, 84.666667% {
+        left: 20.15625%;
+        top: 46.01852%;
+        width: 11.51042%;
+        height: 15.37037%;
+        background-size: 100.15082% 100%;
+        background-position: 50.00315% 0%;
+        opacity: 1;
+      }
+  
+      89.166667%, 100% {
+        left: 18.48958%;
+        top: 39.16667%;
+        width: 10.57292%;
+        height: 14.07407%;
+        background-size: 100% 100.16446%;
+        background-position: 0% 50.003%;
+        opacity: 1;
+      }
+    }
+  
+  
+  
+    .photo04 {
+      background-image: url("images/photo04.jpg");
+      animation-name: photo04-move;
+      z-index: 4;
+    }
+  
+    @keyframes photo04-move {
+  
+      0%, 22.333333% {
+        left: 0%;
+        top: 102%;
+        width: 16.875%;
+        height: 40.18519%;
+        background-size: 100.46296% 100%;
+        background-position: 49.99973% 0%;
+        opacity: 1;
+      }
+  
+      27%, 33.333333%, 34.666667% {
+        left: 0%;
+        top: 33.51852%;
+        width: 16.875%;
+        height: 40.18519%;
+        background-size: 100.46296% 100%;
+        background-position: 49.99973% 0%;
+        opacity: 1;
+      }
+  
+      39.166667%, 50%, 51.333333% {
+        left: 16.19792%;
+        top: 34.81481%;
+        width: 12.13542%;
+        height: 28.7037%;
+        background-size: 100.00001% 100.21506%;
+        background-position: 0% 49.99543%;
+        opacity: 1;
+      }
+  
+      55.833333%, 66.666667%, 68% {
+        left: 25.26042%;
+        top: 40.18519%;
+        width: 9.42708%;
+        height: 22.40741%;
+        background-size: 100.27624% 100%;
+        background-position: 50.0008% 0%;
+        opacity: 1;
+      }
+  
+      72.5%, 83.333333%, 84.666667% {
+        left: 31.71875%;
+        top: 40.83333%;
+        width: 8.64583%;
+        height: 20.46296%;
+        background-size: 100% 100.15082%;
+        background-position: 0% 50.00465%;
+        opacity: 1;
+      }
+  
+      89.166667%, 100% {
+        left: 29.11458%;
+        top: 34.35185%;
+        width: 7.96875%;
+        height: 18.7963%;
+        background-size: 99.99999% 100.4926%;
+        background-position: 0% 50.00155%;
+        opacity: 1;
+      }
+    }
+  
+  
+   
+  
+    .photo05 {
+      background-image: url("images/photo05.jpg");
+      animation-name: photo05-move;
+      z-index: 5;
+    }
+  
+    @keyframes photo05-move {
+  
+      0%, 5.666667% {
+        left: 0%;
+        top: 102%;
+        width: 26.5625%;
+        height: 51.66667%;
+        background-size: 146.875% 100.71429%;
+        background-position: 100.66406% 19.86769%;
+        opacity: 1;
+      }
+  
+      10.333333%, 16.666667%, 18% {
+        left: 0%;
+        top: 28.05556%;
+        width: 26.5625%;
+        height: 51.66667%;
+        background-size: 146.875% 100.71429%;
+        background-position: 100.66406% 19.86769%;
+        opacity: 1;
+      }
+  
+      22.5%, 33.333333%, 34.666667% {
+        left: 16.82292%;
+        top: 39.35185%;
+        width: 17.70833%;
+        height: 34.35185%;
+        background-size: 146.875% 100.71428%;
+        background-position: 100.66407% 19.86872%;
+        opacity: 1;
+      }
+  
+      39.166667%, 50%, 51.333333% {
+        left: 28.28125%;
+        top: 39.07407%;
+        width: 12.65625%;
+        height: 24.53704%;
+        background-size: 146.87501% 100.71428%;
+        background-position: 100.66405% 19.86779%;
+        opacity: 1;
+      }
+  
+      55.833333%, 66.666667%, 68% {
+        left: 34.6875%;
+        top: 43.42593%;
+        width: 9.84375%;
+        height: 19.16667%;
+        background-size: 146.875% 100.71429%;
+        background-position: 100.66407% 19.86795%;
+        opacity: 1;
+      }
+  
+      72.5%, 83.333333%, 84.666667% {
+        left: 40.36458%;
+        top: 43.7963%;
+        width: 8.95833%;
+        height: 17.59259%;
+        background-size: 146.87502% 100.71429%;
+        background-position: 100.66403% 19.868%;
+        opacity: 1;
+      }
+  
+      89.166667%, 100% {
+        left: 33.07292%;
+        top: 37.12963%;
+        width: 12.13542%;
+        height: 16.11111%;
+        background-size: 100% 100.43103%;
+        background-position: 0% 50%;
+        opacity: 1;
+      }
+    }
+  
+  
+   
+  
+    .photo06 {
+      background-image: url("images/photo06.jpg");
+      animation-name: photo06-move;
+      z-index: 6;
+    }
+  
+    @keyframes photo06-move {
+  
+      0%, 1.5%, 1.333333% {
+        left: 8.64583%;
+        top: 0.37037%;
+        width: 39.32292%;
+        height: 99.62963%;
+        background-size: 110.3429% 103.28394%;
+        background-position: -0.86266% 99.97754%;
+        opacity: 1;
+      }
+  
+      5.833333%, 16.666667%, 18% {
+        left: 26.40625%;
+        top: 21.2963%;
+        width: 23.125%;
+        height: 58.42593%;
+        background-size: 110.3429% 103.28392%;
+        background-position: -0.86266% 99.97791%;
+        opacity: 1;
+      }
+  
+      22.5%, 33.333333%, 34.666667% {
+        left: 34.375%;
+        top: 34.81481%;
+        width: 15.3125%;
+        height: 38.88889%;
+        background-size: 110.34291% 103.28392%;
+        background-position: -0.86266% 99.97787%;
+        opacity: 1;
+      }
+  
+      39.166667%, 50%, 51.333333% {
+        left: 40.88542%;
+        top: 35.83333%;
+        width: 10.9375%;
+        height: 27.77778%;
+        background-size: 110.34291% 103.28394%;
+        background-position: -0.86266% 99.9777%;
+        opacity: 1;
+      }
+  
+      55.833333%, 66.666667%, 68% {
+        left: 44.47917%;
+        top: 40.92593%;
+        width: 8.54167%;
+        height: 21.66667%;
+        background-size: 110.3429% 103.28393%;
+        background-position: -0.86266% 99.97756%;
+        opacity: 1;
+      }
+  
+      72.5%, 83.333333%, 84.666667% {
+        left: 49.27083%;
+        top: 41.48148%;
+        width: 7.8125%;
+        height: 19.90741%;
+        background-size: 110.34291% 103.28394%;
+        background-position: -0.86266% 99.97731%;
+        opacity: 1;
+      }
+  
+      89.166667%, 100% {
+        left: 45.26042%;
+        top: 35%;
+        width: 7.1875%;
+        height: 18.14815%;
+        background-size: 110.34291% 103.28394%;
+        background-position: -0.86266% 99.97747%;
+        opacity: 1;
+      }
+    }
+  
+  
+
+  
+    .photo07 {
+      background-image: url("images/photo07.jpg");
+      animation-name: photo07-move;
+      z-index: 7;
+    }
+  
+    @keyframes photo07-move {
+  
+      0%, 1.5%, 1.333333% {
+        left: 47.96875%;
+        top: -0.09259%;
+        width: 43.33333%;
+        height: 100.09259%;
+        background-size: 100.24616% 102.76491%;
+        background-position: 0.00049% -9.0742%;
+        opacity: 1;
+      }
+  
+      5.833333%, 16.666667%, 18% {
+        left: 49.53125%;
+        top: 20.92593%;
+        width: 25.36458%;
+        height: 58.7963%;
+        background-size: 100.24616% 102.76491%;
+        background-position: 0.0005% -9.074%;
+        opacity: 1;
+      }
+  
+      22.5%, 33.333333%, 34.666667% {
+        left: 49.6875%;
+        top: 34.72222%;
+        width: 16.82292%;
+        height: 38.98148%;
+        background-size: 100.24616% 102.7649%;
+        background-position: 0.0005% -9.07408%;
+        opacity: 1;
+      }
+  
+      39.166667%, 50%, 51.333333% {
+        left: 51.82292%;
+        top: 35.64815%;
+        width: 12.13542%;
+        height: 27.96296%;
+        background-size: 100.24618% 102.76491%;
+        background-position: 0.00052% -9.07409%;
+        opacity: 1;
+      }
+  
+      55.833333%, 66.666667%, 68% {
+        left: 53.02083%;
+        top: 40.83333%;
+        width: 9.42708%;
+        height: 21.75926%;
+        background-size: 100.24617% 102.76492%;
+        background-position: 0.00045% -9.07393%;
+        opacity: 1;
+      }
+  
+      72.5%, 83.333333%, 84.666667% {
+        left: 57.08333%;
+        top: 41.38889%;
+        width: 8.64583%;
+        height: 20%;
+        background-size: 100.24618% 102.76492%;
+        background-position: 0.00049% -9.07393%;
+        opacity: 1;
+      }
+  
+      89.166667%, 100% {
+        left: 52.44792%;
+        top: 34.90741%;
+        width: 7.86458%;
+        height: 18.24074%;
+        background-size: 100.24616% 102.76491%;
+        background-position: 0.00054% -9.07397%;
+        opacity: 1;
+      }
+    }
+  
+  
+  
+  
+    .photo08 {
+      background-image: url("images/photo08.jpg");
+      animation-name: photo08-move;
+      z-index: 8;
+    }
+  
+    @keyframes photo08-move {
+  
+      0%, 10.833333% {
+        left: 74.89583%;
+        top: 102%;
+        width: 25.10417%;
+        height: 59.44444%;
+        background-size: 100% 100.10385%;
+        background-position: 0% 49.99085%;
+        opacity: 1;
+      }
+  
+      15.666667%, 16.666667%, 18% {
+        left: 74.89583%;
+        top: 20.27778%;
+        width: 25.10417%;
+        height: 59.44444%;
+        background-size: 100% 100.10385%;
+        background-position: 0% 49.99085%;
+        opacity: 1;
+      }
+  
+      22.5%, 33.333333%, 34.666667% {
+        left: 66.51042%;
+        top: 34.35185%;
+        width: 16.66667%;
+        height: 39.44444%;
+        background-size: 100% 100.15649%;
+        background-position: 0% 49.9976%;
+        opacity: 1;
+      }
+  
+      39.166667%, 50%, 51.333333% {
+        left: 63.95833%;
+        top: 35.37037%;
+        width: 11.92708%;
+        height: 28.24074%;
+        background-size: 100.00001% 100.10929%;
+        background-position: 0% 49.9955%;
+        opacity: 1;
+      }
+  
+      55.833333%, 66.666667%, 68% {
+        left: 62.44792%;
+        top: 40.64815%;
+        width: 9.32292%;
+        height: 21.94444%;
+        background-size: 100% 100.70324%;
+        background-position: 0% 50.00048%;
+        opacity: 1;
+      }
+  
+      72.5%, 83.333333%, 84.666667% {
+        left: 65.72917%;
+        top: 41.2037%;
+        width: 8.48958%;
+        height: 20.18519%;
+        background-size: 100.30675% 100%;
+        background-position: 49.9996% 0%;
+        opacity: 1;
+      }
+  
+      89.166667%, 100% {
+        left: 60.3125%;
+        top: 34.72222%;
+        width: 7.8125%;
+        height: 18.51852%;
+        background-size: 100% 100%;
+        background-position: 0% 0%;
+        opacity: 1;
+      }
+    }
+  
+  
+ 
+  
+    .photo09 {
+      background-image: url("images/photo09.jpg");
+      animation-name: photo09-move;
+      z-index: 9;
+    }
+  
+    @keyframes photo09-move {
+  
+      0%, 27.5% {
+        left: 83.17708%;
+        top: 102%;
+        width: 16.66667%;
+        height: 39.35185%;
+        background-size: 100% 100.39217%;
+        background-position: 0% 49.9991%;
+        opacity: 1;
+      }
+  
+      32.333333%, 33.333333%, 34.666667% {
+        left: 83.17708%;
+        top: 44.53704%;
+        width: 16.66667%;
+        height: 39.35185%;
+        background-size: 100% 100.39217%;
+        background-position: 0% 49.9991%;
+        opacity: 1;
+      }
+  
+      39.166667%, 50%, 51.333333% {
+        left: 75.88542%;
+        top: 42.68519%;
+        width: 11.92708%;
+        height: 28.24074%;
+        background-size: 100.00001% 100.10929%;
+        background-position: 0% 49.9955%;
+        opacity: 1;
+      }
+  
+      55.833333%, 66.666667%, 68% {
+        left: 71.77083%;
+        top: 46.2963%;
+        width: 9.27083%;
+        height: 22.03704%;
+        background-size: 100.2809% 99.99999%;
+        background-position: 50% 0%;
+        opacity: 1;
+      }
+  
+      72.5%, 83.333333%, 84.666667% {
+        left: 74.21875%;
+        top: 46.38889%;
+        width: 8.54167%;
+        height: 20.18519%;
+        background-size: 100% 100.30583%;
+        background-position: 0% 49.9988%;
+        opacity: 1;
+      }
+  
+      89.166667%, 100% {
+        left: 68.125%;
+        top: 39.53704%;
+        width: 7.86458%;
+        height: 18.42593%;
+        background-size: 100% 101.17253%;
+        background-position: 0% 49.99966%;
+        opacity: 1;
+      }
+    }
+  
+  
+
+  
+    .photo10 {
+      background-image: url("images/photo10.jpg");
+      animation-name: photo10-move;
+      z-index: 10;
+    }
+  
+    @keyframes photo10-move {
+  
+      0%, 44.166667% {
+        left: 87.8125%;
+        top: 102%;
+        width: 12.08333%;
+        height: 28.7037%;
+        background-size: 100.21552% 100%;
+        background-position: 49.9986% 0%;
+        opacity: 1;
+      }
+  
+      49%, 50%, 51.333333% {
+        left: 87.8125%;
+        top: 42.12963%;
+        width: 12.08333%;
+        height: 28.7037%;
+        background-size: 100.21552% 100%;
+        background-position: 49.9986% 0%;
+        opacity: 1;
+      }
+  
+      55.833333%, 66.666667%, 68% {
+        left: 81.04167%;
+        top: 45.92593%;
+        width: 9.47917%;
+        height: 22.31481%;
+        background-size: 100% 100.69157%;
+        background-position: 0% 49.99952%;
+        opacity: 1;
+      }
+  
+      72.5%, 83.333333%, 84.666667% {
+        left: 82.76042%;
+        top: 46.01852%;
+        width: 8.59375%;
+        height: 20.46296%;
+        background-size: 100.45455% 99.99999%;
+        background-position: 50% 0%;
+        opacity: 1;
+      }
+  
+      89.166667%, 100% {
+        left: 75.98958%;
+        top: 39.16667%;
+        width: 7.91667%;
+        height: 18.7963%;
+        background-size: 100.16446% 100%;
+        background-position: 50.0014% 0%;
+        opacity: 1;
+      }
+    }
+  
+  
+    
+  
+    .photo11 {
+      background-image: url("images/photo11.jpg");
+      animation-name: photo11-move;
+      z-index: 11;
+    }
+  
+    @keyframes photo11-move {
+  
+      0%, 60.833333% {
+        left: 90.52083%;
+        top: 102%;
+        width: 9.47917%;
+        height: 22.31481%;
+        background-size: 100% 100.69157%;
+        background-position: 0% 49.99952%;
+        opacity: 1;
+      }
+  
+      65.666667%, 66.666667%, 68% {
+        left: 90.52083%;
+        top: 45.92593%;
+        width: 9.47917%;
+        height: 22.31481%;
+        background-size: 100% 100.69157%;
+        background-position: 0% 49.99952%;
+        opacity: 1;
+      }
+  
+      72.5%, 83.333333%, 84.666667% {
+        left: 91.25%;
+        top: 46.01852%;
+        width: 8.64583%;
+        height: 20.46296%;
+        background-size: 100% 100.15082%;
+        background-position: 0% 50.00465%;
+        opacity: 1;
+      }
+  
+      89.166667%, 100% {
+        left: 83.85417%;
+        top: 39.16667%;
+        width: 7.91667%;
+        height: 18.7963%;
+        background-size: 100.16446% 100%;
+        background-position: 50.0014% 0%;
+        opacity: 1;
+      }
+    }
+  
+  
+    
+  
+    .photo12 {
+      background-image: url("images/photo12.jpg");
+      animation-name: photo12-move;
+      z-index: 12;
+    }
+  
+    @keyframes photo12-move {
+  
+      0%, 89.666667% {
+        left: 91.77083%;
+        top: 102%;
+        width: 7.96875%;
+        height: 18.7963%;
+        background-size: 99.99999% 100.4926%;
+        background-position: 0% 50.00155%;
+        opacity: 1;
+      }
+  
+      98.333333%, 100% {
+        left: 91.77083%;
+        top: 39.53704%;
+        width: 7.96875%;
+        height: 18.7963%;
+        background-size: 99.99999% 100.4926%;
+        background-position: 0% 50.00155%;
+        opacity: 1;
+      }
+    }
+  }
+  
+
+  
+  @media (prefers-reduced-motion: reduce) {
+  
+    .animated, .fallback {
+      display: none !important;
+    }
+  
+    .still {
+      display: block !important;
+    }
+  }
+  
+  .still {
+    display: none;
+  }
+  
+  .still .page-image {
+    width: min(100vw, 177.77778vh);
+    display: block;
+    aspect-ratio: 16 / 9;
+  }
+  
+  .still section {
+    height: 100vh;
+    display: grid;
+    place-items: center;
+  }
+  
+
+  
+  .page-image {
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+  }
+  
+  .page1 {
+    background-image: url("images/page1.jpg");
+  }
+  
+  .page2 {
+    background-image: url("images/page2.jpg");
+  }
+  
+  .page3 {
+    background-image: url("images/page3.jpg");
+  }
+  
+  .page4 {
+    background-image: url("images/page4.jpg");
+  }
+  
+  .page5 {
+    background-image: url("images/page5.jpg");
+  }
+  
+  .page6 {
+    background-image: url("images/page6.jpg");
+  }
+  
+  .page7 {
+    background-image: url("images/page7.jpg");
+  }
+  
